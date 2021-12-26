@@ -54,7 +54,7 @@ Method uses Dijkstra's algorithm The explanation of the algorithm can be seen on
 
 List shortestPath(int src, int dest)
 
-** list:**
+**_list:_**
 
 This method computes the the shortest path between src to dest - as an ordered List of nodes:
 
