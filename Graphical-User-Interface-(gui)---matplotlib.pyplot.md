@@ -1,5 +1,8 @@
 ## Plots the graph
 
+### A0.json
+![](https://github.com/nivk99/OOP_Ex3/blob/main/Image/A0.png)
+
 ### A1.json
 ![](https://github.com/nivk99/OOP_Ex3/blob/main/Image/A1.png)
 
