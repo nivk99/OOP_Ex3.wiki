@@ -10,7 +10,8 @@ Processor: Intel (R) Core (TM) i5-1035G1 CPU @ 1.00GHz 1.19 GHz
 RAM: 20.0 GB
 
 
-The table describes times on graphs of:
+
+## The table describes times on graphs of:
 
 A. 1000 vertices and 20,000 edge
 
