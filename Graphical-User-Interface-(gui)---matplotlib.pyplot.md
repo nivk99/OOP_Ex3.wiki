@@ -1,4 +1,1 @@
 ## Plots the graph
-
-
-![A1.json](https://github.com/nivk99/OOP_Ex3/blob/main/grap.png)
