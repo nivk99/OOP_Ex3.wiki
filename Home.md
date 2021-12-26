@@ -8,5 +8,5 @@ In this project we test different algorithms for a graph with direction and weig
 ## Dijkstra Animation
 Dijkstra's algorithm is an algorithm for finding the shortest paths between nodes in a graph, which may represent, for example, road networks. It was conceived by computer scientist Edsger W. Dijkstra in 1956 and published three years later.
 
-
+![](https://github.com/nivk99/OOP_Ex3/blob/main/diagram.png)
 
