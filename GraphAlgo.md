@@ -101,3 +101,6 @@ The method goes through each and every vertex and checks which distance is the s
 
 
 ### plot_graph(self) -> None:
+
+This function draws the directed graph with vertices and sides
+Which uses matplotlib
