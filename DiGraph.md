@@ -1,5 +1,16 @@
 ## class DiGraph
 
+This is the class where the graph is kept
+The fields of the class are:
+A dictionary of all sides with id key and value is the vertex.
+A dictionary of all the ribs entering the vertex with weight.
+Dictionary of all sides coming out of vertex with weight.
+mc - says all changes were.
+size -Says what amount of edges
+
+
+
+
 ### v_size(self) -> int:
 
 This method returns the number of vertices (nodes) in the graph.Time O (1)
