@@ -1,5 +1,6 @@
 ## class GraphAlgo:
 
+In this class you can find methods that work on the graph. In this class you can see a number of different algorithms that help this class.
 
 
 ### get_graph(self) -> GraphInterface:
