@@ -1,6 +1,9 @@
-## A0.json:
+## It shows the aiming graph with arrows
 
 [To activate the function, enter here](https://github.com/nivk99/OOP_Ex3/blob/main/src/gui2Graph.py)
+
+
+## A0.json:
 
 ![](https://github.com/nivk99/OOP_Ex3/blob/main/Image/gui/guiA0.png)
 
