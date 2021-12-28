@@ -1,4 +1,4 @@
-## It shows the aiming graph with arrows
+## It shows the graph oriented with arrows
 
 [To activate the function, enter here](https://github.com/nivk99/OOP_Ex3/blob/main/src/gui2Graph.py)
 
