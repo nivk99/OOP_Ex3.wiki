@@ -1,5 +1,7 @@
 ## A0.json:
 
+[To activate the function, enter here](https://github.com/nivk99/OOP_Ex3/blob/main/src/gui2Graph.py)
+
 ![](https://github.com/nivk99/OOP_Ex3/blob/main/Image/gui/guiA0.png)
 
 ## A1.json:
